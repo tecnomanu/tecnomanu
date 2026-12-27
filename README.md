@@ -1,4 +1,4 @@
-<a href="https://tecnomanu.com/en/"><img src="./assets/tecnomanu-cover.webp" alt="TecnoManu: senior full-stack developer, AI agents, projects and games" width="100%" /></a>
+<a href="https://tecnomanu.com/en/"><img src="./assets/tecnomanu-projects.webp" alt="TecnoManu: If I need something, I code it. Projects: APX, Pasala, Remove Background, Isla Motor and Last Berm." width="100%" /></a>
 
 # Hi, I'm Manu (TecnoManu)
 
