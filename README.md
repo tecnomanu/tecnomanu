@@ -4,7 +4,9 @@
 
 **Tech Lead at Bytetravel / Globely. Backend-first full-stack developer building AI tooling, MCP servers, ChatGPT Apps, and open-source utilities.**
 
-I work mostly with **PHP, Laravel, TypeScript, JavaScript, Python, NestJS, FastAPI, Docker, MCP, APC/APX, and AI agents**.
+I work mostly with **PHP, Laravel, TypeScript, JavaScript, Python, NestJS, FastAPI, Docker, MCP, and AI agents**.
+
+My biggest project is **[APX](https://apxagent.app/)**: your own team of AI agents, open source and on your machine. Everything I build is at **[tecnomanu.com](https://tecnomanu.com/)**.
 
 Right now I care most about:
 
@@ -15,6 +17,7 @@ Right now I care most about:
 - video automation for docs and social publishing
 - local-first AI tools
 
+[![Website](https://img.shields.io/badge/Web-tecnomanu.com-11383b)](https://tecnomanu.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-tecnomanu-181717?logo=github&logoColor=white)](https://github.com/tecnomanu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Manuel%20Bru%C3%B1a-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuelbrunia/)
 [![Instagram](https://img.shields.io/badge/Instagram-@tecno.manu-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/tecno.manu/)
@@ -23,21 +26,21 @@ Right now I care most about:
 ---
 
 <div align="center">
-  <a href="https://github.com/agentprojectcontext/apx">
-    <img src="./assets/apx-banner.webp" width="100%" alt="APX - Meet your crew. AI agents that live on your computer, keep their memory in plain files, and hand work to each other." />
+  <a href="https://apxagent.app/">
+    <img src="./assets/apx-banner.webp" width="100%" alt="APX - Meet your crew. Your own team of AI agents, open source and on your machine." />
   </a>
   <h2>⚡ Now: APX, meet your crew</h2>
   <p>
-    AI agents that live on your computer, keep their memory in plain files, and hand work to each other. Open source, runs on your machine.
+    Your own team of AI agents, open source and on your machine. A super-agent that answers you anywhere, and a crew per project that works with your tools.
   </p>
 
 ```bash
-npm i -g @agentprojectcontext/apx
+curl -fsSL https://apxagent.app/install.sh | bash
 ```
 
   <p>
     <a href="https://github.com/agentprojectcontext/apx"><img alt="Repo" src="https://img.shields.io/badge/REPO-agentprojectcontext%2Fapx-4ade2f?style=for-the-badge&logo=github&logoColor=white&labelColor=050a12" /></a>
-    <a href="https://www.npmjs.com/package/@agentprojectcontext/apx"><img alt="npm" src="https://img.shields.io/badge/NPM-%40agentprojectcontext%2Fapx-4ade2f?style=for-the-badge&logo=npm&logoColor=white&labelColor=050a12" /></a>
+    <a href="https://apxagent.app/"><img alt="Website" src="https://img.shields.io/badge/WEB-apxagent.app-4ade2f?style=for-the-badge&logoColor=white&labelColor=050a12" /></a>
   </p>
 </div>
 
@@ -47,16 +50,22 @@ npm i -g @agentprojectcontext/apx
 
 ### APX
 
-**APX** is my local agent runtime: a crew of agents that live on your machine, keep their memory in plain files, and pass work to each other. It runs agents, routines, MCPs, Telegram bridges and project tasks on top of shared project context.
+**APX** is an open-source home for your own team of AI agents, running on your machine.
 
-Where APC is the portable context contract, APX is the execution and coordination layer.
+- **One super-agent, everywhere.** It answers in the app, on your phone, and on Telegram, WhatsApp, Discord, Slack or iMessage.
+- **A crew per project.** Agents with a role and their own notes. They hand work to each other and you follow every step.
+- **Your tools and your models.** Skills, MCP servers and a browser you can watch them use, with ChatGPT, Claude, Gemini or local models. Claude Code and Codex sessions sit beside your chats.
 
+It runs on macOS, Windows and Linux, with an Android app and your own server if you want one.
+
+- Web and downloads: https://apxagent.app/
 - Repo: https://github.com/agentprojectcontext/apx
-- Install: `npm i -g @agentprojectcontext/apx`
+- Install on macOS or Linux: `curl -fsSL https://apxagent.app/install.sh | bash`
+- Install on Windows: `irm https://apxagent.app/install.ps1 | iex`
 
 ### APC - Agent Project Context
 
-I'm pushing **APC (Agent Project Context)**: an open convention for storing durable AI project context in a shared `.apc/` folder.
+**APC (Agent Project Context)** is a separate thing from APX: an open convention, not an app, for storing durable AI project context in a shared `.apc/` folder.
 
 The idea is simple:
 
@@ -147,6 +156,6 @@ I worked on the **Bytetravel ChatGPT App**, published in the ChatGPT Apps direct
 - LinkedIn: https://www.linkedin.com/in/manuelbrunia/
 - Instagram: https://www.instagram.com/tecno.manu/
 - TikTok: https://www.tiktok.com/@tecno.manu
-- Web: https://incubit.com.ar/
+- Web: https://tecnomanu.com/
 
 > Build fast. Ship simple. Keep context.
